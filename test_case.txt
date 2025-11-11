@@ -1,0 +1,16 @@
+Test Sequence
+
+Select 1 → Register new user
+
+Username: testuser
+Password: Test123
+Email: test@test.com
+Name: Test User
+
+
+Select 2 → Login with credentials
+Select 1 → View profile
+Select 2 → Change password to NewPass789
+Select 3 → Logout
+Select 2 → Login with new password
+Select 3 → View all registered users
